@@ -1,0 +1,7 @@
+Guide a ball past glass pegs and into a target ring. 7Peg has 112 circuits across seven workshops, covering single and double bounces, glancing contacts, portals, numbered pegs, narrow corridors, and puzzles that combine rules.
+
+Drag on the board or use the etched scale and angle buttons to aim. Preview the trajectory, then launch. After a miss, see how close the ball came to the center of the ring and compare the previous shot with your current aim.
+
+Earn stars by solving puzzles and improving your best ratings. Stars unlock workshops and workbench color themes. Spend two available stars to reveal a puzzle’s solution path and angle. In Progress, review your recent first-shot distances and work toward a medal for solving seven different puzzles without revealing their hints beforehand.
+
+Play the Daily puzzle or try one circuit from each workshop in the Weekly tournament. Compare your personal scores for this week and last week. 7Peg runs offline on iPhone and iPad with iOS or iPadOS 17.4 or later, in portrait or landscape.

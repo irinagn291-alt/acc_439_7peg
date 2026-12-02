@@ -1,0 +1,142 @@
+Application, 0x113050f00, pid: 88216, label: '7PegPuzzles' <App element pid: 88216>
+  Window (Main), 0x113051040, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4347953152.4>
+    Other, 0x113051180, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4348911104.6>
+    Other, 0x113050280, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392471040.7>
+      Other, 0x1130503c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392471680.9>
+        Other, 0x113050c80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4347972096.11>
+          Other, 0x113050a00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4403954144.12>
+            Other, 0x113050dc0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4348707840.13>
+              Other, 0x113050b40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392476800.14>
+                Other, 0x113050780, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392010752.172>
+                  Other, 0x1130508c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4347974656.18>
+                    Other, 0x113050500, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4403958464.23>
+                      Other, 0x113050640, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4403959904.28>
+                        Other, 0x113050000, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392186880.29>
+                          NavigationBar, 0x113050140, {{0.0, 32.0}, {1032.0, 54.0}}, identifier: '7PegPuzzles' <AX element pid: 88216, elementOrHash.elementID: 4392203776.30>
+                            Button, 0x113051400, {{982.0, 36.0}, {36.0, 36.0}}, identifier: 'wallet', label: 'Hints' <AX element pid: 88216, elementOrHash.elementID: 4534982272.33>
+                          Other, 0x113051680, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4349336576.31>
+                            Other, 0x1130517c0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392046080.34>
+                              Other, 0x113051900, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4402577408.36>
+                                Other, 0x113051a40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4586566144.173>
+                                  ScrollView, 0x113051b80, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4349463552.38>
+                                    Other, 0x113051cc0, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4349335680.39>
+                                      Other, 0x113051e00, {{0.0, 0.0}, {1032.0, 126.0}} <AX element pid: 88216, elementOrHash.elementID: 4541776320.43>
+                                    Other, 0x113051f40, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4349335232.40>
+                                    Other, 0x113052080, {{0.0, 86.0}, {1032.0, 907.5}} <AX element pid: 88216, elementOrHash.elementID: 4534977152.41>
+                                      StaticText, 0x1130521c0, {{48.0, 102.0}, {236.0, 41.0}}, label: 'Find your path.' <AX element pid: 88216, elementOrHash.elementID: 4403961984.44>
+                                      Button, 0x113052300, {{48.0, 165.0}, {936.0, 110.0}}, identifier: 'daily', label: 'Daily puzzle, Puzzle 9, Ready to play' <AX element pid: 88216, elementOrHash.elementID: 4403959744.45>
+                                        Other, 0x113052440, {{724.0, 165.0}, {260.0, 110.0}} <AX element pid: 88216, elementOrHash.elementID: 4403954944.59>
+                                        StaticText, 0x113052580, {{66.0, 182.4}, {112.0, 14.5}}, label: 'Daily puzzle' <AX element pid: 88216, elementOrHash.elementID: 4403954464.60>
+                                        Image, 0x1130526c0, {{66.0, 183.0}, {13.5, 13.5}}, identifier: 'sun.max', label: 'Brightness Higher' <AX element pid: 88216, elementOrHash.elementID: 4403954784.61>
+                                        StaticText, 0x113052800, {{65.0, 206.5}, {84.5, 26.5}}, label: 'Puzzle 9' <AX element pid: 88216, elementOrHash.elementID: 4403959264.62>
+                                        Image, 0x113052940, {{940.0, 213.5}, {13.0, 13.0}}, identifier: 'arrow.up.forward', label: 'Up-Forward Arrow' <AX element pid: 88216, elementOrHash.elementID: 4403959104.63>
+                                        StaticText, 0x113052a80, {{65.0, 242.0}, {82.0, 16.0}}, label: 'Ready to play' <AX element pid: 88216, elementOrHash.elementID: 4403955744.64>
+                                      StaticText, 0x113052bc0, {{48.0, 297.5}, {104.5, 16.0}}, label: 'solved  1/112' <AX element pid: 88216, elementOrHash.elementID: 4403961664.46>
+                                      StaticText, 0x113052d00, {{952.0, 298.0}, {32.0, 16.0}}, label: '2' <AX element pid: 88216, elementOrHash.elementID: 4403961024.47>
+                                      Button, 0x113052e40, {{48.0, 336.0}, {936.0, 44.5}}, identifier: 'tournament', label: 'Weekly tournament' <AX element pid: 88216, elementOrHash.elementID: 4403957184.48>
+                                        Image, 0x113052f80, {{50.5, 350.0}, {15.0, 16.5}}, identifier: 'flag.checkered', label: 'Checkered Flag' <AX element pid: 88216, elementOrHash.elementID: 4403956704.65>
+                                        StaticText, 0x1130530c0, {{79.5, 348.0}, {155.0, 20.5}}, label: 'Weekly tournament' <AX element pid: 88216, elementOrHash.elementID: 4403959424.66>
+                                        Image, 0x113053200, {{977.5, 353.0}, {6.0, 10.5}}, identifier: 'chevron.forward', label: 'Forward' <AX element pid: 88216, elementOrHash.elementID: 4403962464.67>
+                                      Button, 0x113053340, {{48.0, 402.5}, {936.0, 67.0}}, identifier: 'workshop-0', label: 'Reflection' <AX element pid: 88216, elementOrHash.elementID: 4403961184.49>
+                                        Other, 0x113053480, {{48.0, 414.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4403953664.68>
+                                        StaticText, 0x1130535c0, {{129.0, 424.0}, {98.5, 24.0}}, label: 'Reflection' <AX element pid: 88216, elementOrHash.elementID: 4403958304.69>
+                                        Image, 0x113053700, {{972.0, 433.0}, {10.5, 6.0}}, identifier: 'chevron.up', label: 'Go Up' <AX element pid: 88216, elementOrHash.elementID: 4403953984.70>
+                                      StaticText, 0x113053840, {{48.0, 469.5}, {239.5, 16.0}}, label: 'Reflect off a peg on the way to the ring.' <AX element pid: 88216, elementOrHash.elementID: 4403961344.50>
+                                      Other, 0x113053980, {{48.0, 497.5}, {880.5, 49.0}} <AX element pid: 88216, elementOrHash.elementID: 4402609952.51>
+                                        Button, 0x113053ac0, {{48.0, 497.5}, {47.5, 49.0}}, identifier: 'level-1', label: 'Puzzle 1, stars 2' <AX element pid: 88216, elementOrHash.elementID: 4540986976.71>
+                                          StaticText, 0x113053c00, {{66.8, 508.8}, {10.0, 19.5}}, label: '1' <AX element pid: 88216, elementOrHash.elementID: 4540975936.111>
+                                          Other, 0x113053d40, {{64.5, 532.5}, {15.0, 3.0}} <AX element pid: 88216, elementOrHash.elementID: 4540986816.112>
+                                        Button, 0x113053e80, {{103.5, 497.5}, {47.5, 49.0}}, identifier: 'level-2', label: 'Puzzle 2, stars 0' <AX element pid: 88216, elementOrHash.elementID: 4540985696.72>
+                                          StaticText, 0x106dfd2c0, {{122.3, 508.8}, {10.0, 19.5}}, label: '2' <AX element pid: 88216, elementOrHash.elementID: 4540986336.113>
+                                          Other, 0x109c79f40, {{120.0, 532.5}, {15.0, 3.0}} <AX element pid: 88216, elementOrHash.elementID: 4540987456.114>
+                                        Button, 0x109c78b40, {{159.0, 497.5}, {47.5, 49.0}}, identifier: 'level-3', label: 'Puzzle 3, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540988576.73>
+                                          Image, 0x109c7a580, {{179.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540988256.115>
+                                          Other, 0x109c7b700, {{175.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4540987776.116>
+                                        Button, 0x109c7b5c0, {{214.5, 497.5}, {47.5, 49.0}}, identifier: 'level-4', label: 'Puzzle 4, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540987616.74>
+                                          Image, 0x109c7be80, {{234.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540989056.117>
+                                          Other, 0x109c7bc00, {{231.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4540986016.118>
+                                        Button, 0x109c7b200, {{270.0, 497.5}, {47.5, 49.0}}, identifier: 'level-5', label: 'Puzzle 5, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540987296.75>
+                                          Image, 0x109c7bac0, {{290.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540976736.119>
+                                          Other, 0x109c78f00, {{286.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4540985056.120>
+                                        Button, 0x109c7bd40, {{325.5, 497.5}, {47.5, 49.0}}, identifier: 'level-6', label: 'Puzzle 6, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540985216.76>
+                                          Image, 0x109c7b840, {{345.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4540976416.121>
+                                          Other, 0x109c7b980, {{342.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4540985856.122>
+                                        Button, 0x109c7a800, {{381.0, 497.5}, {47.5, 49.0}}, identifier: 'level-7', label: 'Puzzle 7, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395088256.77>
+                                          Image, 0x109c7b340, {{401.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395085696.123>
+                                          Other, 0x109c7b0c0, {{397.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4395088096.124>
+                                        Button, 0x109c7af80, {{436.5, 497.5}, {47.5, 49.0}}, identifier: 'level-8', label: 'Puzzle 8, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395084096.78>
+                                          Image, 0x109c79b80, {{456.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395088736.125>
+                                          Other, 0x109c7a6c0, {{453.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4395073696.126>
+                                        Button, 0x109c7ae40, {{492.0, 497.5}, {48.0, 49.0}}, identifier: 'level-9', label: 'Puzzle 9, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395084416.79>
+                                          Image, 0x109c7abc0, {{512.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395089536.127>
+                                          Other, 0x109c7aa80, {{508.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4395085056.128>
+                                        Button, 0x109c7ad00, {{548.0, 497.5}, {47.5, 49.0}}, identifier: 'level-10', label: 'Puzzle 10, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395089696.80>
+                                          Image, 0x109c7a300, {{567.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4395089056.129>
+                                          Other, 0x109c7a940, {{564.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4395089216.130>
+                                        Button, 0x109c7a1c0, {{603.5, 497.5}, {47.5, 49.0}}, identifier: 'level-65', label: 'Puzzle 65, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402601152.81>
+                                          Image, 0x109c79cc0, {{623.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4347441664.131>
+                                          Other, 0x113064c80, {{619.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4402595072.132>
+                                        Button, 0x113064640, {{659.0, 497.5}, {47.5, 49.0}}, identifier: 'level-66', label: 'Puzzle 66, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402596672.82>
+                                          Image, 0x113064000, {{678.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402595552.133>
+                                          Other, 0x113064140, {{675.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4402597632.134>
+                                        Button, 0x113064b40, {{714.5, 497.5}, {47.5, 49.0}}, identifier: 'level-67', label: 'Puzzle 67, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402601632.83>
+                                          Image, 0x113064780, {{734.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402596992.135>
+                                          Other, 0x1130652c0, {{730.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4402597312.136>
+                                        Button, 0x113064dc0, {{770.0, 497.5}, {47.5, 49.0}}, identifier: 'level-68', label: 'Puzzle 68, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402602272.84>
+                                          Image, 0x113064500, {{789.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402602752.137>
+                                          Other, 0x113065a40, {{786.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4402600992.138>
+                                        Button, 0x113064a00, {{825.5, 497.5}, {47.5, 49.0}}, identifier: 'level-69', label: 'Puzzle 69, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402601792.85>
+                                          Image, 0x1130643c0, {{845.0, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402602592.139>
+                                          Other, 0x1130661c0, {{841.5, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4402602432.140>
+                                        Button, 0x1130648c0, {{881.0, 497.5}, {47.5, 49.0}}, identifier: 'level-70', label: 'Puzzle 70, stars 0', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402608832.86>
+                                          Image, 0x113065900, {{900.5, 513.0}, {8.0, 11.5}}, identifier: 'lock', label: 'Lock', Disabled <AX element pid: 88216, elementOrHash.elementID: 4402600672.141>
+                                          Other, 0x113065b80, {{897.0, 529.5}, {15.0, 3.0}}, Disabled <AX element pid: 88216, elementOrHash.elementID: 4402600832.142>
+                                      Button, 0x113064280, {{48.0, 561.5}, {936.0, 67.0}}, identifier: 'workshop-1', label: 'Tangent, 12 ★' <AX element pid: 88216, elementOrHash.elementID: 4402608352.52>
+                                        Other, 0x113065cc0, {{48.0, 573.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4402609632.87>
+                                        StaticText, 0x1130657c0, {{129.0, 574.8}, {79.0, 24.0}}, label: 'Tangent' <AX element pid: 88216, elementOrHash.elementID: 4402608512.88>
+                                        StaticText, 0x113067ac0, {{129.0, 601.8}, {27.5, 13.5}}, label: '12 ★' <AX element pid: 88216, elementOrHash.elementID: 4402599072.89>
+                                        Image, 0x113067c00, {{972.0, 592.0}, {10.5, 6.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 88216, elementOrHash.elementID: 4402598912.90>
+                                      Button, 0x1130675c0, {{48.0, 628.5}, {936.0, 67.0}}, identifier: 'workshop-2', label: 'Double bounce, 24 ★' <AX element pid: 88216, elementOrHash.elementID: 4545397376.53>
+                                        Other, 0x113067d40, {{48.0, 640.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4545396736.91>
+                                        StaticText, 0x113067980, {{129.0, 641.8}, {145.5, 24.0}}, label: 'Double bounce' <AX element pid: 88216, elementOrHash.elementID: 4545396896.92>
+                                        StaticText, 0x113067200, {{129.0, 668.8}, {27.5, 13.5}}, label: '24 ★' <AX element pid: 88216, elementOrHash.elementID: 4545397056.93>
+                                        Image, 0x113067840, {{972.0, 659.0}, {10.5, 6.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 88216, elementOrHash.elementID: 4545397216.94>
+                                      Button, 0x113067480, {{48.0, 695.5}, {936.0, 67.0}}, identifier: 'workshop-3', label: 'Portals, 36 ★' <AX element pid: 88216, elementOrHash.elementID: 4545398176.54>
+                                        Other, 0x113066d00, {{48.0, 707.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4545397536.95>
+                                        StaticText, 0x113066f80, {{129.0, 708.8}, {68.5, 24.0}}, label: 'Portals' <AX element pid: 88216, elementOrHash.elementID: 4545397696.96>
+                                        StaticText, 0x113067340, {{129.0, 735.8}, {27.5, 13.5}}, label: '36 ★' <AX element pid: 88216, elementOrHash.elementID: 4545397856.97>
+                                        Image, 0x1130670c0, {{972.0, 726.0}, {10.5, 6.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 88216, elementOrHash.elementID: 4545398016.98>
+                                      Button, 0x113067e80, {{48.0, 762.5}, {936.0, 67.0}}, identifier: 'workshop-4', label: 'Contact order, 48 ★' <AX element pid: 88216, elementOrHash.elementID: 4545398976.55>
+                                        Other, 0x113066e40, {{48.0, 774.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4545398336.99>
+                                        StaticText, 0x113067700, {{129.0, 775.8}, {133.5, 24.0}}, label: 'Contact order' <AX element pid: 88216, elementOrHash.elementID: 4545398496.100>
+                                        StaticText, 0x113066440, {{129.0, 802.8}, {27.5, 13.5}}, label: '48 ★' <AX element pid: 88216, elementOrHash.elementID: 4545398656.101>
+                                        Image, 0x113066bc0, {{972.0, 793.0}, {10.5, 6.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 88216, elementOrHash.elementID: 4545398816.102>
+                                      Button, 0x113066080, {{48.0, 829.5}, {936.0, 67.0}}, identifier: 'workshop-5', label: 'Narrow corridors, 60 ★' <AX element pid: 88216, elementOrHash.elementID: 4545399776.56>
+                                        Other, 0x113066940, {{48.0, 841.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4545399136.103>
+                                        StaticText, 0x113066800, {{129.0, 842.8}, {167.0, 24.0}}, label: 'Narrow corridors' <AX element pid: 88216, elementOrHash.elementID: 4545399296.104>
+                                        StaticText, 0x113065540, {{129.0, 869.8}, {27.5, 13.5}}, label: '60 ★' <AX element pid: 88216, elementOrHash.elementID: 4545399456.105>
+                                        Image, 0x113066580, {{972.0, 860.0}, {10.5, 6.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 88216, elementOrHash.elementID: 4545399616.106>
+                                      Button, 0x1130666c0, {{48.0, 896.5}, {936.0, 67.0}}, identifier: 'workshop-6', label: 'Combinations, 72 ★' <AX element pid: 88216, elementOrHash.elementID: 4545400576.57>
+                                        Other, 0x113065680, {{48.0, 908.5}, {68.0, 43.0}} <AX element pid: 88216, elementOrHash.elementID: 4545399936.107>
+                                        StaticText, 0x113065e00, {{129.0, 909.8}, {137.0, 24.0}}, label: 'Combinations' <AX element pid: 88216, elementOrHash.elementID: 4545400096.108>
+                                        StaticText, 0x113065f40, {{129.0, 936.8}, {27.5, 13.5}}, label: '72 ★' <AX element pid: 88216, elementOrHash.elementID: 4545400256.109>
+                                        Image, 0x113066300, {{972.0, 927.0}, {10.5, 6.0}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 88216, elementOrHash.elementID: 4545400416.110>
+                                    Other, 0x113066a80, {{999.0, 86.0}, {30.0, 1260.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 88216, elementOrHash.elementID: 4392050176.42>
+                                      Other, 0x113064f00, {{1026.0, 451.5}, {3.0, 891.5}} <AX element pid: 88216, elementOrHash.elementID: 4349341952.58>
+                                    Other, 0x113065400, {{999.0, 86.0}, {30.0, 1260.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 88216, elementOrHash.elementID: 4392050176.42>
+                                      Other, 0x113065180, {{1026.0, 451.5}, {3.0, 891.5}} <AX element pid: 88216, elementOrHash.elementID: 4349341952.58>
+                          Toolbar, 0x113044000, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'Toolbar', label: 'Toolbar' <AX element pid: 88216, elementOrHash.elementID: 4392187392.32>
+                            Other, 0x113044140, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4534979712.35>
+              Other, 0x113044280, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4347958272.15>
+                Other, 0x1130443c0, {{0.0, 32.0}, {1032.0, 44.0}} <AX element pid: 88216, elementOrHash.elementID: 4349444992.17>
+                  Button, 0x113044500, {{309.0, 36.0}, {120.0, 36.0}}, identifier: 'circle.hexagongrid.fill', label: 'Workshops', Selected <AX element pid: 88216, elementOrHash.elementID: 4392199936.19>
+                    Button, 0x113044640, {{309.0, 36.0}, {120.0, 36.0}}, identifier: 'circle.hexagongrid.fill', label: 'Workshops', Selected <AX element pid: 88216, elementOrHash.elementID: 4392277504.24>
+                  Button, 0x113044780, {{429.0, 36.0}, {95.0, 36.0}}, identifier: 'paintpalette.fill', label: 'Themes' <AX element pid: 88216, elementOrHash.elementID: 4392200704.20>
+                    Button, 0x1130448c0, {{429.0, 36.0}, {95.0, 36.0}}, identifier: 'paintpalette.fill', label: 'Themes' <AX element pid: 88216, elementOrHash.elementID: 4392280064.25>
+                  Button, 0x113044a00, {{524.0, 36.0}, {102.0, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Progress' <AX element pid: 88216, elementOrHash.elementID: 4392201472.21>
+                    Button, 0x113044b40, {{524.0, 36.0}, {102.0, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Progress' <AX element pid: 88216, elementOrHash.elementID: 4392282624.26>
+                  Button, 0x113044c80, {{626.0, 36.0}, {97.0, 36.0}}, identifier: 'slider.horizontal.3', label: 'Settings' <AX element pid: 88216, elementOrHash.elementID: 4392202240.22>
+                    Button, 0x113044dc0, {{626.0, 36.0}, {97.0, 36.0}}, identifier: 'slider.horizontal.3', label: 'Settings' <AX element pid: 88216, elementOrHash.elementID: 4392285184.27>
+  Window, 0x113044f00, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4402661888.5>
+    Other, 0x113045040, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392274944.8>
+      Other, 0x113045180, {{0.0, 0.0}, {1032.0, 1376.0}} <AX element pid: 88216, elementOrHash.elementID: 4392273408.10>

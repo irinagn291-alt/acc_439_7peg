@@ -1,0 +1,20 @@
+{
+  "iPad": {
+    "pids": [
+      "81225"
+    ],
+    "samePoolLock": true,
+    "details": [
+      "p81225\nf3\nn/Users/belzephyrus/Documents/gambling_factory/.artifacts/locks/simulator-activity.lock"
+    ]
+  },
+  "iPhoneRetry": {
+    "pids": [
+      "30335"
+    ],
+    "samePoolLock": true,
+    "details": [
+      "p30335\nf3\nn/Users/belzephyrus/Documents/gambling_factory/.artifacts/locks/simulator-activity.lock"
+    ]
+  }
+}

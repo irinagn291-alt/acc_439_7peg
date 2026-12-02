@@ -1,0 +1,42 @@
+{
+  "devices" : {
+    "com.apple.CoreSimulator.SimRuntime.xrOS-27-2" : [
+
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-27-2" : [
+      {
+        "dataPath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/B3A0C1EF-540F-460C-9C1B-F560FB9AE2E4\/data",
+        "dataPathSize" : 3401408512,
+        "logPath" : "\/Users\/belzephyrus\/Library\/Logs\/CoreSimulator\/B3A0C1EF-540F-460C-9C1B-F560FB9AE2E4",
+        "udid" : "B3A0C1EF-540F-460C-9C1B-F560FB9AE2E4",
+        "lastUsedAt" : "2026-11-15T10:33:58Z",
+        "isAvailable" : true,
+        "logPathSize" : 376832,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17",
+        "state" : "Booted",
+        "name" : "iPhone 17"
+      },
+      {
+        "dataPath" : "\/Users\/belzephyrus\/Library\/Developer\/CoreSimulator\/Devices\/4FAF3336-98A8-4973-B26F-1E194E87FCEA\/data",
+        "dataPathSize" : 865079296,
+        "logPath" : "\/Users\/belzephyrus\/Library\/Logs\/CoreSimulator\/4FAF3336-98A8-4973-B26F-1E194E87FCEA",
+        "udid" : "4FAF3336-98A8-4973-B26F-1E194E87FCEA",
+        "lastUsedAt" : "2026-11-15T13:53:38Z",
+        "isAvailable" : true,
+        "logPathSize" : 114688,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB",
+        "state" : "Booted",
+        "name" : "GF isolated manual-qa aff52ca26f8b4372a67667c57fd5d996 iPad Pro 13-inch (M5)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.watchOS-27-2" : [
+
+    ],
+    "com.apple.CoreSimulator.SimRuntime.tvOS-27-2" : [
+
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4" : [
+
+    ]
+  }
+}

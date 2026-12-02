@@ -1,0 +1,730 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project PegPuzzle.xcodeproj -scheme LilacArc -configuration QzDevelopment -destination id=FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853 -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 300 -derivedDataPath Build/TestPreparation -resultBundlePath QA/iPhone/Tests.xcresult CODE_SIGNING_ALLOWED=NO ONLY_ACTIVE_ARCH=YES ARCHS=arm64 test-without-building
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGNING_ALLOWED = NO
+    ONLY_ACTIVE_ARCH = YES
+
+Writing result bundle at path:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/QA/iPhone/Tests.xcresult
+
+2026-11-15 13:12:40.025 xcodebuild[27455:6723705]  iOSSimulator: FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853: Failed to launch app with identifier: org.lilacarc.pegrealm and options: {
+    "activate_suspended" = 0;
+    arguments =     (
+    );
+    environment =     {
+        "APP_DISTRIBUTOR_ID_OVERRIDE" = "com.apple.AppStore";
+        "CA_ASSERT_MAIN_THREAD_TRANSACTIONS" = 0;
+        "CA_DEBUG_TRANSACTIONS" = 0;
+        "DYLD_FRAMEWORK_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks";
+        "DYLD_INSERT_LIBRARIES" = "/usr/lib/libRPAC.dylib:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator/PrismPaths.app/Frameworks/libXCTestBundleInject.dylib:/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator/PrismPaths.app/Frameworks/libXCTestBundleInject.dylib:/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib";
+        "DYLD_LIBRARY_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib";
+        "IDE_CHOSEN_LOGGING_METHOD" = 1;
+        "LLVM_PROFILE_FILE" = "/dev/null";
+        NSUnbufferedIO = YES;
+        "OS_ACTIVITY_DT_MODE" = YES;
+        "PERFC_ENABLE_EXTENDED_DIAGNOSTIC_FORMAT" = 1;
+        "PERFC_ENABLE_PROFILE_MODE" = 1;
+        "PERFC_RESET_INSERT_LIBRARIES" = 1;
+        "PERFC_SUPPRESS_SYSTEM_REPORTS" = 1;
+        "RUN_DESTINATION_DEVICE_NAME" = "GF isolated manual-qa f98997b18df74c259eda121f2180e10e iPhone 18 Pro";
+        "RUN_DESTINATION_DEVICE_PLATFORM_IDENTIFIER" = "com.apple.platform.iphonesimulator";
+        "RUN_DESTINATION_DEVICE_UDID" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+        "SQLITE_ENABLE_THREAD_ASSERTIONS" = 1;
+        "SWIFT_BACKTRACE" = "enable=no";
+        TERM = dumb;
+        XCInjectBundleInto = unused;
+        "XCODE_SCHEME_NAME" = LilacArc;
+        XCTestBundleInjectPath = "/usr/lib/libRPAC.dylib:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator/PrismPaths.app/Frameworks/libXCTestBundleInject.dylib:/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator/PrismPaths.app/Frameworks/libXCTestBundleInject.dylib:/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib";
+        XCTestBundlePath = "PlugIns/PrismChecks.xctest";
+        XCTestConfigurationFilePath = "";
+        XCTestSessionIdentifier = "E5719E9E-E5F4-4A6C-BC76-09D430000C21";
+        "__XCODE_BUILT_PRODUCTS_DIR_PATHS" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_DYLD_FRAMEWORK_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_DYLD_LIBRARY_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator:/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_LLVM_PROFILE_FILE" = "/dev/null";
+    };
+    stderr = "/dev/ttys000";
+    stdout = "/dev/ttys000";
+    "terminate_running_process" = 1;
+    "wait_for_debugger" = 1;
+} (error = Error Domain=FBSOpenApplicationServiceErrorDomain Code=3 "Simulator device failed to launch org.lilacarc.pegrealm." UserInfo={NSUnderlyingError=0x79535ac7e0 {Error Domain=FBSOpenApplicationServiceErrorDomain Code=3 "(null)" UserInfo={BSErrorCodeDescription=ProcessExited, NSLocalizedFailure=Process failed to launch., FBSOpenApplicationRequestID=0x841b, NSUnderlyingError=0x79535ac870 {Error Domain=FBProcessExit Code=64 "The process failed to launch." UserInfo={NSUnderlyingError=0x79535ac840 {Error Domain=RBSRequestErrorDomain Code=5 "Launch failed." UserInfo=0x795355f080 (not displayed)}, BSErrorCodeDescription=launch-failed, NSLocalizedFailureReason=The process failed to launch.}}}}, NSLocalizedDescription=Simulator device failed to launch org.lilacarc.pegrealm., NSLocalizedFailure=Process failed to launch., FBSOpenApplicationRequestID=0x841b, SimCallingSelector=launchApplicationWithID:options:pid:error:, BSErrorCodeDescription=ProcessExited})
+2026-11-15 13:12:40.036 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba8823c0:24523c20bb0978c0:Launching PrismChecks Finished with error: Simulator device failed to launch org.lilacarc.pegrealm.
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 3
+User Info: {
+    BSErrorCodeDescription = ProcessExited;
+    DVTErrorCreationDateKey = "2026-11-15 10:12:40 +0000";
+    FBSOpenApplicationRequestID = 0x841b;
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    NSLocalizedFailure = "Process failed to launch.";
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+Process failed to launch.
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 3
+User Info: {
+    BSErrorCodeDescription = ProcessExited;
+    FBSOpenApplicationRequestID = 0x841b;
+    NSLocalizedFailure = "Process failed to launch.";
+}
+--
+The operation couldn’t be completed. The process failed to launch.
+Domain: FBProcessExit
+Code: 64
+Failure Reason: The process failed to launch.
+User Info: {
+    BSErrorCodeDescription = "launch-failed";
+}
+--
+The operation couldn’t be completed. Launch failed.
+Domain: RBSRequestErrorDomain
+Code: 5
+Failure Reason: Launch failed.
+--
+Launchd job spawn failed
+Domain: NSPOSIXErrorDomain
+Code: 163
+--
+
+2026-11-15 13:12:40.036 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba8823c0:24523c20bb0978c0:Launching PrismChecks com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+    "device_model" = "iPhone19,2";
+    "device_osBuild" = "27.2 (24B8117)";
+    "device_osBuild_monotonic" = 24001117008000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone19,2";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 5460;
+    "operation_errorCode" = 3;
+    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.2";
+    "sdk_osVersion" = "27.2";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 24001118008000000;
+}
+2026-11-15 13:12:40.037 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba8823c0:24523c20ba8823c0: Finished with error: Simulator device failed to launch org.lilacarc.pegrealm.
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 3
+User Info: {
+    BSErrorCodeDescription = ProcessExited;
+    DVTErrorCreationDateKey = "2026-11-15 10:12:40 +0000";
+    FBSOpenApplicationRequestID = 0x841b;
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    NSLocalizedFailure = "Process failed to launch.";
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+Process failed to launch.
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 3
+User Info: {
+    BSErrorCodeDescription = ProcessExited;
+    FBSOpenApplicationRequestID = 0x841b;
+    NSLocalizedFailure = "Process failed to launch.";
+}
+--
+The operation couldn’t be completed. The process failed to launch.
+Domain: FBProcessExit
+Code: 64
+Failure Reason: The process failed to launch.
+User Info: {
+    BSErrorCodeDescription = "launch-failed";
+}
+--
+The operation couldn’t be completed. Launch failed.
+Domain: RBSRequestErrorDomain
+Code: 5
+Failure Reason: Launch failed.
+--
+Launchd job spawn failed
+Domain: NSPOSIXErrorDomain
+Code: 163
+--
+
+2026-11-15 13:12:40.037 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba8823c0:24523c20ba8823c0: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+    "device_model" = "iPhone19,2";
+    "device_osBuild" = "27.2 (24B8117)";
+    "device_osBuild_monotonic" = 24001117008000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone19,2";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 5473;
+    "operation_errorCode" = 3;
+    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.2";
+    "sdk_osVersion" = "27.2";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 24001118008000000;
+}
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/QA/iPhone/Tests.xcresult
+
+2026-11-15 13:12:44.972056+0300 PrismJourney-Runner[27552:6725128] [Default] Running tests...
+objc[27552]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1057c8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10577c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-15 13:12:50.711.
+Test Suite 'PrismJourney.xctest' started at 2026-11-15 13:12:50.711.
+Test Suite 'QzJourney' started at 2026-11-15 13:12:50.711.
+Test Case '-[PrismJourney.QzJourney testFirstRunPhysicsAndPersistence]' started.
+    t =     0.01s Start Test at 2026-11-15 13:12:50.717
+    t =     0.15s Set Up
+    t =     0.16s Open org.lilacarc.pegrealm
+    t =     0.16s     Launch org.lilacarc.pegrealm
+2026-11-15 13:12:51.293 xcodebuild[27455:6723704] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 13:12:51.293 xcodebuild[27455:6723704] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-11-15 13:12:51.468 xcodebuild[27455:6723706]  iOSSimulator: FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853: Failed to launch app with identifier: org.lilacarc.pegrealm and options: {
+    "activate_suspended" = 0;
+    arguments =     (
+        "--fresh-proof",
+        "-AppleLanguages",
+        "(en)",
+        "-AppleLocale",
+        "en_US"
+    );
+    environment =     {
+        "APP_DISTRIBUTOR_ID_OVERRIDE" = "com.apple.AppStore";
+        "CA_ASSERT_MAIN_THREAD_TRANSACTIONS" = 0;
+        "CA_DEBUG_TRANSACTIONS" = 0;
+        "DYLD_FRAMEWORK_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "DYLD_INSERT_LIBRARIES" = "/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/usr/lib/libRPAC.dylib";
+        "DYLD_LIBRARY_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "IDE_CHOSEN_LOGGING_METHOD" = 1;
+        "LLVM_PROFILE_FILE" = "/dev/null";
+        NSUnbufferedIO = YES;
+        "OS_ACTIVITY_DT_MODE" = YES;
+        "OS_ACTIVITY_MODE" = info;
+        "PERFC_ENABLE_EXTENDED_DIAGNOSTIC_FORMAT" = 1;
+        "PERFC_ENABLE_PROFILE_MODE" = 1;
+        "PERFC_RESET_INSERT_LIBRARIES" = 1;
+        "PERFC_SUPPRESS_SYSTEM_REPORTS" = 1;
+        "SWIFT_BACKTRACE" = "enable=no";
+        TERM = dumb;
+        "XCODE_SCHEME_NAME" = LilacArc;
+        "__XCODE_BUILT_PRODUCTS_DIR_PATHS" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_DYLD_FRAMEWORK_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_DYLD_LIBRARY_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_LLVM_PROFILE_FILE" = "/dev/null";
+    };
+    stderr = "/dev/ttys001";
+    stdout = "/dev/ttys001";
+    "terminate_running_process" = 1;
+    "wait_for_debugger" = 1;
+} (error = Error Domain=NSPOSIXErrorDomain Code=3 "No such process" UserInfo={SimCallingSelector=launchApplicationWithID:options:pid:error:, NSLocalizedDescription=Simulator device failed to launch org.lilacarc.pegrealm., NSUnderlyingError=0x7953d9c210 {Error Domain=NSPOSIXErrorDomain Code=3 "No such process" UserInfo={NSLocalizedDescription=Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error.}}})
+2026-11-15 13:12:51.468 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20bb097700:24523c20bad21040:Launching PrismPaths Finished with error: Simulator device failed to launch org.lilacarc.pegrealm.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+User Info: {
+    DVTErrorCreationDateKey = "2026-11-15 10:12:51 +0000";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+--
+
+2026-11-15 13:12:51.468 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20bb097700:24523c20bad21040:Launching PrismPaths com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+    "device_model" = "iPhone19,2";
+    "device_osBuild" = "27.2 (24B8117)";
+    "device_osBuild_monotonic" = 24001117008000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone19,2";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 139;
+    "operation_errorCode" = 3;
+    "operation_errorDomain" = NSPOSIXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 0;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.2";
+    "sdk_osVersion" = "27.2";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 24001118008000000;
+}
+2026-11-15 13:12:51.469 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20bb097700:24523c20bb097700: Finished with error: Simulator device failed to launch org.lilacarc.pegrealm.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+User Info: {
+    DVTErrorCreationDateKey = "2026-11-15 10:12:51 +0000";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+--
+
+2026-11-15 13:12:51.469 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20bb097700:24523c20bb097700: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+    "device_model" = "iPhone19,2";
+    "device_osBuild" = "27.2 (24B8117)";
+    "device_osBuild_monotonic" = 24001117008000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone19,2";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 142;
+    "operation_errorCode" = 3;
+    "operation_errorDomain" = NSPOSIXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 0;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.2";
+    "sdk_osVersion" = "27.2";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 24001118008000000;
+}
+/Tests/QzJourney.swift:4: error: -[PrismJourney.QzJourney testFirstRunPhysicsAndPersistence] : Failed to get launch progress for <XCUIApplicationImpl: 0x105a1b8c0 org.lilacarc.pegrealm at /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator/PrismPaths.app>: Simulator device failed to launch org.lilacarc.pegrealm. No such process. (Underlying Error: Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error. No such process)
+    t =     1.40s Tear Down
+Test Case '-[PrismJourney.QzJourney testFirstRunPhysicsAndPersistence]' failed (1.427 seconds).
+Test Case '-[PrismJourney.QzJourney testLocalizedDailyAndPermissionDenial]' started.
+    t =     0.00s Start Test at 2026-11-15 13:12:52.144
+    t =     0.02s Set Up
+    t =     0.03s         Open org.lilacarc.pegrealm
+    t =     0.03s             Launch org.lilacarc.pegrealm
+2026-11-15 13:12:52.174 xcodebuild[27455:6723704] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-11-15 13:12:52.174 xcodebuild[27455:6723704] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-11-15 13:12:52.310 xcodebuild[27455:6723831]  iOSSimulator: FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853: Failed to launch app with identifier: org.lilacarc.pegrealm and options: {
+    "activate_suspended" = 0;
+    arguments =     (
+        "-AppleLanguages",
+        "(de)",
+        "-AppleLocale",
+        "de_DE"
+    );
+    environment =     {
+        "APP_DISTRIBUTOR_ID_OVERRIDE" = "com.apple.AppStore";
+        "CA_ASSERT_MAIN_THREAD_TRANSACTIONS" = 0;
+        "CA_DEBUG_TRANSACTIONS" = 0;
+        "DYLD_FRAMEWORK_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "DYLD_INSERT_LIBRARIES" = "/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.Z3Mabo/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/usr/lib/libRPAC.dylib";
+        "DYLD_LIBRARY_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "IDE_CHOSEN_LOGGING_METHOD" = 1;
+        "LLVM_PROFILE_FILE" = "/dev/null";
+        NSUnbufferedIO = YES;
+        "OS_ACTIVITY_DT_MODE" = YES;
+        "OS_ACTIVITY_MODE" = info;
+        "PERFC_ENABLE_EXTENDED_DIAGNOSTIC_FORMAT" = 1;
+        "PERFC_ENABLE_PROFILE_MODE" = 1;
+        "PERFC_RESET_INSERT_LIBRARIES" = 1;
+        "PERFC_SUPPRESS_SYSTEM_REPORTS" = 1;
+        "SWIFT_BACKTRACE" = "enable=no";
+        TERM = dumb;
+        "XCODE_SCHEME_NAME" = LilacArc;
+        "__XCODE_BUILT_PRODUCTS_DIR_PATHS" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_DYLD_FRAMEWORK_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_DYLD_LIBRARY_PATH" = "/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator";
+        "__XPC_LLVM_PROFILE_FILE" = "/dev/null";
+    };
+    stderr = "/dev/ttys001";
+    stdout = "/dev/ttys001";
+    "terminate_running_process" = 1;
+    "wait_for_debugger" = 1;
+} (error = Error Domain=NSPOSIXErrorDomain Code=3 "No such process" UserInfo={SimCallingSelector=launchApplicationWithID:options:pid:error:, NSLocalizedDescription=Simulator device failed to launch org.lilacarc.pegrealm., NSUnderlyingError=0x79535f1710 {Error Domain=NSPOSIXErrorDomain Code=3 "No such process" UserInfo={NSLocalizedDescription=Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error.}}})
+2026-11-15 13:12:52.311 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba9e0200:24523c20ba9e0340:Launching PrismPaths Finished with error: Simulator device failed to launch org.lilacarc.pegrealm.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+User Info: {
+    DVTErrorCreationDateKey = "2026-11-15 10:12:52 +0000";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+--
+
+2026-11-15 13:12:52.311 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba9e0200:24523c20ba9e0340:Launching PrismPaths com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+    "device_model" = "iPhone19,2";
+    "device_osBuild" = "27.2 (24B8117)";
+    "device_osBuild_monotonic" = 24001117008000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone19,2";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 132;
+    "operation_errorCode" = 3;
+    "operation_errorDomain" = NSPOSIXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 0;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.2";
+    "sdk_osVersion" = "27.2";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 24001118008000000;
+}
+2026-11-15 13:12:52.312 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba9e0200:24523c20ba9e0200: Finished with error: Simulator device failed to launch org.lilacarc.pegrealm.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+User Info: {
+    DVTErrorCreationDateKey = "2026-11-15 10:12:52 +0000";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error.
+Domain: NSPOSIXErrorDomain
+Code: 3
+Failure Reason: No such process
+--
+
+2026-11-15 13:12:52.312 xcodebuild[27455:6723704] [MT] IDELaunchReport: 24523c20ba9e0200:24523c20ba9e0200: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853";
+    "device_model" = "iPhone19,2";
+    "device_osBuild" = "27.2 (24B8117)";
+    "device_osBuild_monotonic" = 24001117008000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone19,2";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 134;
+    "operation_errorCode" = 3;
+    "operation_errorDomain" = NSPOSIXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 0;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.2";
+    "sdk_osVersion" = "27.2";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 24001118008000000;
+}
+/Tests/QzJourney.swift:20: error: -[PrismJourney.QzJourney testLocalizedDailyAndPermissionDenial] : Failed to get launch progress for <XCUIApplicationImpl: 0x105a1b8c0 org.lilacarc.pegrealm at /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/Build/TestPreparation/Build/Products/QzDevelopment-iphonesimulator/PrismPaths.app>: Simulator device failed to launch org.lilacarc.pegrealm. No such process. (Underlying Error: Application launch for 'org.lilacarc.pegrealm' did not return a process handle nor launch error. No such process)
+    t =     0.25s Tear Down
+Test Case '-[PrismJourney.QzJourney testLocalizedDailyAndPermissionDenial]' failed (0.285 seconds).
+Test Suite 'QzJourney' failed at 2026-11-15 13:12:52.430.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 1.712 (1.718) seconds
+Test Suite 'PrismJourney.xctest' failed at 2026-11-15 13:12:52.430.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 1.712 (1.719) seconds
+Test Suite 'All tests' failed at 2026-11-15 13:12:52.430.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 1.712 (1.720) seconds
+2026-11-15 13:12:52.733 xcodebuild[27455:6726339]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-11-15 13:12:52.740 xcodebuild[27455:6723704] [MT] IDETestOperationsObserverDebug: 18.868 elapsed -- Testing started completed.
+2026-11-15 13:12:52.740 xcodebuild[27455:6723704] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-15 13:12:52.740 xcodebuild[27455:6723704] [MT] IDETestOperationsObserverDebug: 18.868 sec, +18.868 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/QA/iPhone/Tests.xcresult
+
+Testing failed:
+	Simulator device failed to launch org.lilacarc.pegrealm.
+	PrismPaths encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to launch org.lilacarc.pegrealm. (Underlying Error: Process failed to launch. (Underlying Error: The operation couldn’t be completed. The process failed to launch. (Underlying Error: The operation couldn’t be completed. Launch failed. (Underlying Error: Launchd job spawn failed))))))
+
+Failing tests:
+	QzJourney.testFirstRunPhysicsAndPersistence()
+	QzJourney.testLocalizedDailyAndPermissionDenial()
+
+** TEST EXECUTE FAILED **
+
+Testing started

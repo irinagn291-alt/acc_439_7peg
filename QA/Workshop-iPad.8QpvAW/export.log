@@ -1,0 +1,60 @@
+Skipped export for QzChecks/testAllRequestedLocalizationsResolve(): no matching attachments
+
+Skipped export for QzChecks/testEveryBundledCircuitHasDeterministicSolution(): no matching attachments
+
+Skipped export for QzChecks/testFirstAccuracyAndWeeklyRecords(): no matching attachments
+
+Skipped export for QzChecks/testHintCurrencyAndMedal(): no matching attachments
+
+Skipped export for QzChecks/testLegacyArchiveAndCalendarChanges(): no matching attachments
+
+Skipped export for QzChecks/testRatingsAndRequiredContacts(): no matching attachments
+
+Exported 5 attachments for: QzJourney/testArabicAndTraditionalChinese():
+File: 51B5D6D6-F62A-4931-9BB9-1CF733404B6F.png, suggested name: "09-traditional-chinese_0_B4681859-2204-4008-8E4D-0D7CEB5FD082.png"
+File: CC10C98F-AAB4-4C10-A328-D3BB64333BB6, suggested name: "Synthesized Event 2026-12-02 at 01.11.48 AM"
+File: 0C8FA789-5BB8-4090-BF6F-3B4236585735.png, suggested name: "08-arabic_0_EA1D9AA3-48F6-4225-A09C-E4290BB38689.png"
+File: 36D1670B-B8D1-44A0-8D7A-56A1A6187281, suggested name: "Synthesized Event 2026-12-02 at 01.11.37 AM"
+File: 7D89F2A5-6537-41D7-BD25-FB14E9938FD0.mp4, suggested name: "Screen Recording 2026-12-02 at 01.11.27 AM.mp4"
+
+Skipped export for QzJourney/testDateRollsOverWithoutLosingCompletedPuzzle(): no matching attachments
+
+Exported 33 attachments for: QzJourney/testFirstRunPhysicsAndPersistence():
+File: 6D765E76-7CFD-4272-8BA1-7C8243C7E101, suggested name: "Synthesized Event 2026-12-02 at 01.12.51 AM"
+File: 60AA56E7-5AFD-4835-BE00-F43C0A884F91, suggested name: "Synthesized Event 2026-12-02 at 01.12.50 AM"
+File: 4B124CF3-26FB-4140-93C7-4D17DDE07881, suggested name: "Synthesized Event 2026-12-02 at 01.12.47 AM"
+File: D76FB84C-233A-42DD-9373-AA58F14ED047, suggested name: "Synthesized Event 2026-12-02 at 01.12.45 AM"
+File: 87C570B2-8864-4C86-8E73-7A10164FD13B, suggested name: "Synthesized Event 2026-12-02 at 01.12.44 AM"
+File: 900DF06B-06BA-43FC-9AEC-15ACB335424B.png, suggested name: "05-success_0_E82F74E2-4B33-44DD-967C-75351A107625.png"
+File: 7ABDC366-4BBD-48B2-A4B4-389306EB3A08, suggested name: "Synthesized Event 2026-12-02 at 01.12.42 AM"
+File: 1393EFF1-8403-4E02-B28C-24EFB9F4E329.png, suggested name: "04-comparison_0_2F9FCB83-7FA0-49E8-B273-C2A4C773A77A.png"
+File: 2FEDC4B9-A0CF-41A0-A2C2-9CFC1C326D9E, suggested name: "Synthesized Event 2026-12-02 at 01.12.41 AM"
+File: 281446F2-A638-406A-9046-61BB4668A1BA, suggested name: "Synthesized Event 2026-12-02 at 01.12.40 AM"
+File: CC28ABE0-99CA-43D9-BAB6-7CCBB1120B2E, suggested name: "Synthesized Event 2026-12-02 at 01.12.40 AM"
+File: C6F66434-F049-48BD-A968-3ABFFD1C09E0, suggested name: "Synthesized Event 2026-12-02 at 01.12.39 AM"
+File: 2F7C5489-0145-4DEF-A93B-ECA456FE166B, suggested name: "Synthesized Event 2026-12-02 at 01.12.39 AM"
+File: 19827E55-864D-4B40-9DDE-502332789824, suggested name: "Synthesized Event 2026-12-02 at 01.12.38 AM"
+File: 406CD125-6907-4B5B-BA38-615A2C82B2DD, suggested name: "Synthesized Event 2026-12-02 at 01.12.38 AM"
+File: 7E0F2C89-13EA-45DA-B9B1-D8F4B73046AD, suggested name: "Synthesized Event 2026-12-02 at 01.12.37 AM"
+File: 0ACD7B7A-2240-4FCA-ACF0-4294B613E72F, suggested name: "Synthesized Event 2026-12-02 at 01.12.37 AM"
+File: 9086DB90-B95A-46BA-9F3C-31D26FC1DFAF, suggested name: "Synthesized Event 2026-12-02 at 01.12.36 AM"
+File: 2BEEAAFE-38E9-47CB-BDE3-F07CA083EAAB, suggested name: "Synthesized Event 2026-12-02 at 01.12.35 AM"
+File: FC712E42-5176-47F9-8267-CF67CCA4AEAE, suggested name: "Synthesized Event 2026-12-02 at 01.12.35 AM"
+File: 91EB5BB4-1ECF-44AA-B432-6850B976BF83.png, suggested name: "03-miss_0_970AB5F5-4B41-45D7-888D-A564DF5FE4CC.png"
+File: 4436F831-1877-4978-BF63-3F6CFA3CFE7F.txt, suggested name: "Debug description for `"failure" StaticText`_0_1328AB38-4CD7-4B35-915C-82600E343496.txt"
+File: BE5FD89C-ED9C-44E7-945E-D8F8B32850AD.txt, suggested name: "Debug description for `"failure" StaticText`_0_E059FB0D-CBBF-4B1D-BEE4-679E045572B0.txt"
+File: 074BC325-B9B7-49DD-B74B-3EC5BC3FE750.txt, suggested name: "Debug description for `"failure" StaticText`_0_E686BD08-0A35-4A71-AB22-B193066744F6.txt"
+File: 834A83E0-8B30-4017-83EE-6DB8556468EB.txt, suggested name: "Debug description for `"failure" StaticText`_0_C387C107-268B-4B60-A9F0-D4B0566DEB10.txt"
+File: 5CBD954A-2B9B-4E06-AC1D-C374C4FC6ABB, suggested name: "Synthesized Event 2026-12-02 at 01.12.29 AM"
+File: E7EA9006-E2A7-41BE-A17B-A339330E8DBA.png, suggested name: "02-level_0_DBCDC7DF-8852-43D6-B89A-6B7EBA5769CA.png"
+File: 4056F15D-D526-4C41-96FE-1ACF4939862B, suggested name: "Synthesized Event 2026-12-02 at 01.12.27 AM"
+File: 1FE8CA40-A056-4D4D-AB0C-2D3582240C11.png, suggested name: "01-workshops_0_64EC83BF-278B-4DD1-82E8-BB9AF84BAC90.png"
+File: 58ECE0BE-60FA-4014-BFE1-8BD189EFE7CA.mp4, suggested name: "Screen Recording 2026-12-02 at 01.12.20 AM.mp4"
+File: F08C2DEA-3604-4D76-A9AD-6777BC91FA9D.txt, suggested name: "Complete Issue Description.txt"
+File: D67B4794-6CB3-4C5C-8D89-CF135E6E00E4.txt, suggested name: "App UI hierarchy for com.pegpuzzle_0_2B61362D-A702-483A-9622-F5F6B604006D.app"
+File: BBC5082F-4450-40A4-94FF-73CCD301B497, suggested name: "UI Snapshot 2026-12-02 at 01.13.00 AM"
+
+Exported 1 attachment for: QzJourney/testLandscapeAndLargestTextKeepAngleControlsReachable():
+File: DAB2702E-549F-48BB-B3C9-1AF8597368F2.png, suggested name: "10-ipad-landscape-large-text_0_39C19CA2-D541-4D8B-B14D-143CAEE8045E.png"
+
+Generated manifest file with attachment details: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/QA/Workshop-iPad.8QpvAW/Attachments/manifest.json

@@ -1,0 +1,2 @@
+Calendar proof: Gregorian civil date, season in range; alternate calendar month range: Optional(Range(1..<14))
+PASS: all 64 bundled circuits, 3-star solutions, determinism, bounds, portal routes, star economy and Codable roundtrip

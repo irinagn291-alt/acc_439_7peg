@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "54CE70D4-C677-4056-AA1B-94DF4099A22B",
+        "deviceName" : "GF isolated manual-qa 8f372f53a0af44e88cefe293bf48a092 iPad Pro 13-inch (M5)",
+        "modelName" : "iPad Pro 13-inch (M5)",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 15,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "LilacArc · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796172830.874,
+  "passedTests" : 15,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796172575.033,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "PrismJourney",
+      "testIdentifier" : 11,
+      "testIdentifierString" : "QzJourney/testFirstRunPhysicsAndPersistence()",
+      "testIdentifierURL" : "test://com.apple.xcode/PegPuzzle/PrismJourney/QzJourney/testFirstRunPhysicsAndPersistence",
+      "testName" : "testFirstRunPhysicsAndPersistence()"
+    }
+  ],
+  "title" : "Test - LilacArc",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 16
+}

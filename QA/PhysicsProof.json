@@ -1,0 +1,520 @@
+{
+  "levels" : [
+    {
+      "accuracy" : 5.6251299914341267e-14,
+      "frames" : 162,
+      "id" : 1,
+      "pegContacts" : 1,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 6.106226635438361e-15,
+      "frames" : 56,
+      "id" : 2,
+      "pegContacts" : 1,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 5.773159728050814e-14,
+      "frames" : 78,
+      "id" : 3,
+      "pegContacts" : 1,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.0886661942303515e-12,
+      "frames" : 160,
+      "id" : 4,
+      "pegContacts" : 6,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.412884706852007e-13,
+      "frames" : 125,
+      "id" : 5,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.8487731520338762e-14,
+      "frames" : 115,
+      "id" : 6,
+      "pegContacts" : 1,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.6249373045554119e-11,
+      "frames" : 233,
+      "id" : 7,
+      "pegContacts" : 6,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.5527136788005009e-14,
+      "frames" : 229,
+      "id" : 8,
+      "pegContacts" : 1,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.5543122344752192e-14,
+      "frames" : 535,
+      "id" : 9,
+      "pegContacts" : 6,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 6.3652786745175646e-14,
+      "frames" : 75,
+      "id" : 10,
+      "pegContacts" : 1,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 4.1387072968745997e-06,
+      "frames" : 704,
+      "id" : 11,
+      "pegContacts" : 13,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.1842378929335004e-14,
+      "frames" : 287,
+      "id" : 12,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 5.4030853865090954e-14,
+      "frames" : 156,
+      "id" : 13,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 5.3290705182007514e-14,
+      "frames" : 284,
+      "id" : 14,
+      "pegContacts" : 5,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.3392983846311686e-09,
+      "frames" : 408,
+      "id" : 15,
+      "pegContacts" : 3,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.8781272833242232e-13,
+      "frames" : 453,
+      "id" : 16,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 7.4014868308343778e-14,
+      "frames" : 304,
+      "id" : 17,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.4802973661668755e-15,
+      "frames" : 251,
+      "id" : 18,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.16212703164346e-07,
+      "frames" : 736,
+      "id" : 19,
+      "pegContacts" : 6,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.4751163253852915e-12,
+      "frames" : 401,
+      "id" : 20,
+      "pegContacts" : 2,
+      "portalPassages" : 0,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.4735768988648488e-12,
+      "frames" : 548,
+      "id" : 21,
+      "pegContacts" : 7,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 4.2928623618839388e-14,
+      "frames" : 259,
+      "id" : 22,
+      "pegContacts" : 1,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.4062824978585317e-14,
+      "frames" : 530,
+      "id" : 23,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.7600568410121774e-08,
+      "frames" : 787,
+      "id" : 24,
+      "pegContacts" : 16,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.6283271027835631e-14,
+      "frames" : 236,
+      "id" : 25,
+      "pegContacts" : 4,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.5765166949677223e-13,
+      "frames" : 605,
+      "id" : 26,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 5.4771002548174394e-14,
+      "frames" : 295,
+      "id" : 27,
+      "pegContacts" : 2,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.7210826184879505e-10,
+      "frames" : 637,
+      "id" : 28,
+      "pegContacts" : 8,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 4.4408920985006262e-14,
+      "frames" : 726,
+      "id" : 29,
+      "pegContacts" : 8,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.9227880203422202e-14,
+      "frames" : 341,
+      "id" : 30,
+      "pegContacts" : 7,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.9819999149888951e-13,
+      "frames" : 472,
+      "id" : 31,
+      "pegContacts" : 5,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 6.6613381477509392e-14,
+      "frames" : 821,
+      "id" : 32,
+      "pegContacts" : 7,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.0148392108723483e-06,
+      "frames" : 477,
+      "id" : 33,
+      "pegContacts" : 8,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.8281672472160912e-13,
+      "frames" : 385,
+      "id" : 34,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.4502288259166107e-14,
+      "frames" : 436,
+      "id" : 35,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.6105635343895606e-12,
+      "frames" : 346,
+      "id" : 36,
+      "pegContacts" : 7,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.8143738363581483e-09,
+      "frames" : 633,
+      "id" : 37,
+      "pegContacts" : 9,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.4287266925094855e-08,
+      "frames" : 428,
+      "id" : 38,
+      "pegContacts" : 10,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.1178614417749486e-11,
+      "frames" : 580,
+      "id" : 39,
+      "pegContacts" : 6,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 4.4408920985006262e-15,
+      "frames" : 423,
+      "id" : 40,
+      "pegContacts" : 4,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.8487731520338762e-14,
+      "frames" : 478,
+      "id" : 41,
+      "pegContacts" : 4,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.5165055224836884e-14,
+      "frames" : 210,
+      "id" : 42,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 0.00011119055012540069,
+      "frames" : 688,
+      "id" : 43,
+      "pegContacts" : 12,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.4802973661668755e-14,
+      "frames" : 304,
+      "id" : 44,
+      "pegContacts" : 2,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.8474111129762605e-12,
+      "frames" : 440,
+      "id" : 45,
+      "pegContacts" : 3,
+      "portalPassages" : 3,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.2884508275116485e-10,
+      "frames" : 618,
+      "id" : 46,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 6.7538567331363692e-15,
+      "frames" : 292,
+      "id" : 47,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.2395548439532908e-07,
+      "frames" : 444,
+      "id" : 48,
+      "pegContacts" : 7,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 5.6251299914341267e-14,
+      "frames" : 181,
+      "id" : 49,
+      "pegContacts" : 1,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.1086244689504383e-14,
+      "frames" : 67,
+      "id" : 50,
+      "pegContacts" : 1,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 6.5133084111342525e-14,
+      "frames" : 199,
+      "id" : 51,
+      "pegContacts" : 2,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.5422034847603454e-09,
+      "frames" : 281,
+      "id" : 52,
+      "pegContacts" : 7,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.3766765505351941e-13,
+      "frames" : 567,
+      "id" : 53,
+      "pegContacts" : 6,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.7763568394002505e-14,
+      "frames" : 301,
+      "id" : 54,
+      "pegContacts" : 3,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 2.4934165843149003e-10,
+      "frames" : 537,
+      "id" : 55,
+      "pegContacts" : 6,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 4.4408920985006262e-15,
+      "frames" : 213,
+      "id" : 56,
+      "pegContacts" : 1,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.3966726368034682e-07,
+      "frames" : 588,
+      "id" : 57,
+      "pegContacts" : 12,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 8.8817841970012523e-15,
+      "frames" : 152,
+      "id" : 58,
+      "pegContacts" : 1,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.213843840256838e-13,
+      "frames" : 155,
+      "id" : 59,
+      "pegContacts" : 2,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 8.1416355139178157e-15,
+      "frames" : 816,
+      "id" : 60,
+      "pegContacts" : 6,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 3.6482150633787569e-10,
+      "frames" : 522,
+      "id" : 61,
+      "pegContacts" : 3,
+      "portalPassages" : 2,
+      "won" : true
+    },
+    {
+      "accuracy" : 0.00016916618945946502,
+      "frames" : 725,
+      "id" : 62,
+      "pegContacts" : 9,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 1.1546319456101628e-13,
+      "frames" : 210,
+      "id" : 63,
+      "pegContacts" : 1,
+      "portalPassages" : 1,
+      "won" : true
+    },
+    {
+      "accuracy" : 7.2105284705988505e-12,
+      "frames" : 558,
+      "id" : 64,
+      "pegContacts" : 5,
+      "portalPassages" : 1,
+      "won" : true
+    }
+  ],
+  "persistenceRoundtrip" : "passed",
+  "result" : "passed",
+  "source" : "actual QzCircuit.swift compiled on host",
+  "starEconomy" : "passed"
+}

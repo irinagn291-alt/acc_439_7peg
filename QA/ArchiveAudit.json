@@ -1,0 +1,39 @@
+{
+  "PrismPaths": {
+    "bytes": 506272,
+    "machine_paths": false,
+    "username": false
+  },
+  "PlugIns/PrismFacet.appex/PrismFacet": {
+    "bytes": 188376,
+    "machine_paths": false,
+    "username": false
+  },
+  "level_bundle_matches_source": true,
+  "PrivacyInfo.xcprivacy": {
+    "NSPrivacyAccessedAPITypes": [
+      {
+        "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+        "NSPrivacyAccessedAPITypeReasons": [
+          "1C8F.1"
+        ]
+      }
+    ],
+    "NSPrivacyCollectedDataTypes": [],
+    "NSPrivacyTracking": false,
+    "NSPrivacyTrackingDomains": []
+  },
+  "PlugIns/PrismFacet.appex/PrivacyInfo.xcprivacy": {
+    "NSPrivacyAccessedAPITypes": [
+      {
+        "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+        "NSPrivacyAccessedAPITypeReasons": [
+          "1C8F.1"
+        ]
+      }
+    ],
+    "NSPrivacyCollectedDataTypes": [],
+    "NSPrivacyTracking": false,
+    "NSPrivacyTrackingDomains": []
+  }
+}

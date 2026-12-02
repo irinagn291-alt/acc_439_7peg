@@ -1,0 +1,34 @@
+{
+  "app": {
+    "bundleId": "org.lilacarc.pegrealm",
+    "minimumOS": "17.4",
+    "deviceFamilies": [
+      1,
+      2
+    ],
+    "locales": [
+      "en",
+      "de",
+      "pt-BR",
+      "fr",
+      "es",
+      "it"
+    ]
+  },
+  "widget": {
+    "bundleId": "org.lilacarc.pegrealm.facet",
+    "minimumOS": "17.4",
+    "deviceFamilies": [
+      1,
+      2
+    ],
+    "locales": [
+      "en",
+      "de",
+      "pt-BR",
+      "fr",
+      "es",
+      "it"
+    ]
+  }
+}

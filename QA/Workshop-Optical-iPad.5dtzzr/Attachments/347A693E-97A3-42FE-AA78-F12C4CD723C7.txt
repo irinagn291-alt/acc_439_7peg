@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.pegpuzzle.app'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"weekly-4" IN identifiers'

@@ -1,0 +1,61 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853",
+        "deviceName" : "GF isolated manual-qa f98997b18df74c259eda121f2180e10e iPhone 18 Pro",
+        "exportedFileName" : "21B1D7F2-EA9B-4BF3-B337-EAF895CBBB3E.txt",
+        "isAssociatedWithFailure" : true,
+        "suggestedHumanReadableName" : "Complete Issue Description.txt"
+      }
+    ],
+    "testIdentifier" : "PrismPaths encountered an error"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853",
+        "deviceName" : "GF isolated manual-qa f98997b18df74c259eda121f2180e10e iPhone 18 Pro",
+        "exportedFileName" : "7B5A38F9-B302-460A-BEFB-4A246348F628.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-11-15 at 01.12.50 PM.mp4",
+        "timestamp" : 1794737570.863
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853",
+        "deviceName" : "GF isolated manual-qa f98997b18df74c259eda121f2180e10e iPhone 18 Pro",
+        "exportedFileName" : "4883E079-F7D3-45A2-9ACB-C924EC6B6DC8.txt",
+        "isAssociatedWithFailure" : true,
+        "suggestedHumanReadableName" : "Complete Issue Description.txt"
+      }
+    ],
+    "testIdentifier" : "QzJourney/testFirstRunPhysicsAndPersistence()",
+    "testIdentifierURL" : "test://com.apple.xcode/PegPuzzle/PrismJourney/QzJourney/testFirstRunPhysicsAndPersistence"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853",
+        "deviceName" : "GF isolated manual-qa f98997b18df74c259eda121f2180e10e iPhone 18 Pro",
+        "exportedFileName" : "066EE89D-EFCE-463C-AFB7-13647376CDB4.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-11-15 at 01.12.52 PM.mp4",
+        "timestamp" : 1794737572.163
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "FCDD8D7D-1F5C-429B-9985-0D4A9BDE7853",
+        "deviceName" : "GF isolated manual-qa f98997b18df74c259eda121f2180e10e iPhone 18 Pro",
+        "exportedFileName" : "A6F51C2B-8554-43AB-8005-8E147878EDFC.txt",
+        "isAssociatedWithFailure" : true,
+        "suggestedHumanReadableName" : "Complete Issue Description.txt"
+      }
+    ],
+    "testIdentifier" : "QzJourney/testLocalizedDailyAndPermissionDenial()",
+    "testIdentifierURL" : "test://com.apple.xcode/PegPuzzle/PrismJourney/QzJourney/testLocalizedDailyAndPermissionDenial"
+  }
+]

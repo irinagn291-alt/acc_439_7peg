@@ -1,0 +1,3 @@
+Built-in image_gen via imagegen skill. Final asset: Resources/Prism.xcassets/AppIcon.appiconset/Prism1024.png (1024 × 1024, opaque).
+
+Use case: stylized-concept. Asset type: finished 1024x1024 iOS app icon for Peg Puzzle. Primary request: rounded-square dark puzzle style, a luminous pale blue ball bouncing off three violet cylindrical pegs toward a clear pink target ring. Refined top-down three-dimensional minimal composition, crisp geometry, a short curved blue light trail showing a deliberate ricochet, substantial breathing room. Color palette: violet #8B5CF6, blue #3B82F6, dark #171223, pink #F472B6. Full-bleed opaque dark background, square image, iOS applies its own corner mask. No text, no logo, no numbers, no currency, no prize rows, no brand imagery, no borders.

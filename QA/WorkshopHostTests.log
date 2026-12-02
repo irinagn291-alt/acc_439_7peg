@@ -1,0 +1,16 @@
+Test Suite 'QzChecks' started at 2026-12-02 00:23:22.772.
+Test Case '-[PhysicsProof.QzChecks testAllRequestedLocalizationsResolve]' started.
+Test Case '-[PhysicsProof.QzChecks testAllRequestedLocalizationsResolve]' passed (0.009 seconds).
+Test Case '-[PhysicsProof.QzChecks testEveryBundledCircuitHasDeterministicSolution]' started.
+Test Case '-[PhysicsProof.QzChecks testEveryBundledCircuitHasDeterministicSolution]' passed (0.161 seconds).
+Test Case '-[PhysicsProof.QzChecks testFirstAccuracyAndWeeklyRecords]' started.
+Test Case '-[PhysicsProof.QzChecks testFirstAccuracyAndWeeklyRecords]' passed (0.005 seconds).
+Test Case '-[PhysicsProof.QzChecks testHintCurrencyAndMedal]' started.
+Test Case '-[PhysicsProof.QzChecks testHintCurrencyAndMedal]' passed (0.005 seconds).
+Test Case '-[PhysicsProof.QzChecks testLegacyArchiveAndCalendarChanges]' started.
+Test Case '-[PhysicsProof.QzChecks testLegacyArchiveAndCalendarChanges]' passed (0.006 seconds).
+Test Case '-[PhysicsProof.QzChecks testRatingsAndRequiredContacts]' started.
+Test Case '-[PhysicsProof.QzChecks testRatingsAndRequiredContacts]' passed (0.010 seconds).
+Test Suite 'QzChecks' passed at 2026-12-02 00:23:22.974.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.198 (0.202) seconds
+Host XCTest result: 6 executed, 0 failures

@@ -1,0 +1,31 @@
+Skipped export for QzChecks/testAllRequestedLocalizationsResolve(): no matching attachments
+
+Skipped export for QzChecks/testEveryBundledCircuitHasDeterministicSolution(): no matching attachments
+
+Skipped export for QzChecks/testFirstAccuracyAndWeeklyRecords(): no matching attachments
+
+Skipped export for QzChecks/testHintCurrencyAndMedal(): no matching attachments
+
+Skipped export for QzChecks/testLegacyArchiveAndCalendarChanges(): no matching attachments
+
+Skipped export for QzChecks/testRatingsAndRequiredContacts(): no matching attachments
+
+Exported 2 attachments for: QzJourney/testArabicAndTraditionalChinese():
+File: CF96DECE-B9F8-48C6-9AFF-5E90A11D7D52.png, suggested name: "09-traditional-chinese_0_48F6A726-CDD9-46C5-95E7-80F77D580770.png"
+File: E2B6ADB6-2664-4BBB-A886-A30263C22254.png, suggested name: "08-arabic_0_6B667B89-A11D-4D58-9CB3-4D0A65D89AC3.png"
+
+Skipped export for QzJourney/testDateRollsOverWithoutLosingCompletedPuzzle(): no matching attachments
+
+Exported 7 attachments for: QzJourney/testFirstRunPhysicsAndPersistence():
+File: 951438B3-59CB-4E3E-A225-FA34D4D045C8.png, suggested name: "07-tournament_0_8FC59F09-B4C7-4030-850B-7191064B86B6.png"
+File: 649D8E3E-3404-4938-BB95-90830255941E.png, suggested name: "06-progress_0_F2D7B0A0-E732-4D56-8D7E-DEEE6541FAE6.png"
+File: 849F6F27-6171-40A7-ADCE-9ED7106F9C89.png, suggested name: "05-success_0_5933D61B-A2D2-495A-93D9-F8BFDF28DA95.png"
+File: 01CFC1F6-6FA5-4D33-87B1-926FF9A2234A.png, suggested name: "04-comparison_0_4115BC1F-63DB-4B5E-9D14-F72214850BA0.png"
+File: FDB2C001-A3DE-48D7-A94C-33972244C9E2.png, suggested name: "03-miss_0_C6223782-795C-4282-97FC-515A7BFE6212.png"
+File: 043AE43D-27EE-4996-BF83-890241685474.png, suggested name: "02-level_0_0C666196-BD93-4501-B14F-538C32273129.png"
+File: FF32DC54-FEBF-4146-B4AF-F63CF72B8644.png, suggested name: "01-workshops_0_60D59C41-7CAF-4100-BB06-1662F1829F9B.png"
+
+Exported 1 attachment for: QzJourney/testLandscapeAndLargestTextKeepAngleControlsReachable():
+File: 37A50BA5-125B-428A-B279-29F9C8F325F7.png, suggested name: "10-iphone-landscape-large-text_0_F44B84F8-8078-41A9-A97C-58E45F70123B.png"
+
+Generated manifest file with attachment details: /Users/belzephyrus/Documents/gambling_factory/output/concepts15nov/19_plinko/03_peg_puzzle/QA/Workshop-iPhone.mHFhBB/Attachments/manifest.json

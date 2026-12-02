@@ -1,0 +1,3 @@
+The first iPhone attempt could not launch the test host before any functional test ran. It used a manual signature with production entitlements. All logs and its xcresult are retained in QA/iPhone.
+
+The corrected test artifact is prepared by Xcode itself with CODE_SIGNING_ALLOWED=YES, CODE_SIGN_IDENTITY=- and the simulator SDK. Xcode generates separate simulated entitlements and signs the main executable, debug dylibs, extension and test runner together. No certificate, private key, provisioning update or App Store action is requested. Production archive signing remains disabled. QA scripts now use Build/TestSigned and do not replace Xcode’s signature.

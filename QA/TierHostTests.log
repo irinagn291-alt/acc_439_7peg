@@ -1,0 +1,20 @@
+Test Suite 'QzChecks' started at 2026-12-02 03:22:45.360.
+Test Case '-[TierProof.QzChecks testAllRequestedLocalizationsResolve]' started.
+Test Case '-[TierProof.QzChecks testAllRequestedLocalizationsResolve]' passed (0.054 seconds).
+Test Case '-[TierProof.QzChecks testCanonicalBundleNameAndTranslatedWidgetCopy]' started.
+Test Case '-[TierProof.QzChecks testCanonicalBundleNameAndTranslatedWidgetCopy]' passed (0.009 seconds).
+Test Case '-[TierProof.QzChecks testEveryBundledCircuitHasDeterministicSolution]' started.
+Test Case '-[TierProof.QzChecks testEveryBundledCircuitHasDeterministicSolution]' passed (0.605 seconds).
+Test Case '-[TierProof.QzChecks testFirstAccuracyAndWeeklyRecords]' started.
+Test Case '-[TierProof.QzChecks testFirstAccuracyAndWeeklyRecords]' passed (0.011 seconds).
+Test Case '-[TierProof.QzChecks testHintCurrencyAndMedal]' started.
+Test Case '-[TierProof.QzChecks testHintCurrencyAndMedal]' passed (0.013 seconds).
+Test Case '-[TierProof.QzChecks testLegacyArchiveAndCalendarChanges]' started.
+Test Case '-[TierProof.QzChecks testLegacyArchiveAndCalendarChanges]' passed (0.009 seconds).
+Test Case '-[TierProof.QzChecks testRatingsAndRequiredContacts]' started.
+Test Case '-[TierProof.QzChecks testRatingsAndRequiredContacts]' passed (0.024 seconds).
+Test Case '-[TierProof.QzChecks testTierLanguageResolution]' started.
+Test Case '-[TierProof.QzChecks testTierLanguageResolution]' passed (0.003 seconds).
+Test Suite 'QzChecks' passed at 2026-12-02 03:22:46.140.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.727 (0.781) seconds
+Host XCTest result: 8 executed, 0 failures

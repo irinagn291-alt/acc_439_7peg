@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.pegpuzzle.app'
+  ↪︎Find: Descendants matching type StaticText
+    ↪︎Find: Elements matching predicate '"failure" IN identifiers'

@@ -1,0 +1,14 @@
+{
+  "reason": "User interrupted the waiting turn; no active owned QA processes remained at inspection",
+  "capturedAtUTC": "2026-11-15T14:44:07.800142Z",
+  "jobs": {
+    "iPad": {
+      "processes": [],
+      "testLogPresent": false
+    },
+    "iPhoneRetry": {
+      "processes": [],
+      "testLogPresent": false
+    }
+  }
+}

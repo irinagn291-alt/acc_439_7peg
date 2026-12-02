@@ -1,0 +1,33 @@
+{
+  "locales": [
+    "en",
+    "de",
+    "pt-BR",
+    "fr",
+    "es",
+    "it"
+  ],
+  "localized_keys": 90,
+  "missing_literal_translation_keys": [],
+  "production_swift_files": 4,
+  "test_swift_files": 2,
+  "source_machine_traces": false,
+  "unique_pbx_objects": 82,
+  "other_projects_compared": 67,
+  "bundled_levels": 64,
+  "world_level_counts": [
+    10,
+    10,
+    10,
+    10,
+    6,
+    6,
+    6,
+    6
+  ],
+  "plist_validation": "passed",
+  "inputs": {
+    "README.md": "f0134d4bc1eab47d1b8d3e37be06fc510be0744a7dc17b95e258885e08ef7e93",
+    "03_peg_puzzle.md": "eccd616cac261f0fa881e904ac11f8e8627acc9aae490cafd2880d6180b82f03"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "aliases" : {
+    "ar" : "ar-SA",
+    "de" : "de-DE",
+    "es-MX" : "es",
+    "fr" : "fr-FR",
+    "it" : "it-IT",
+    "ja" : "ja-JP",
+    "ko" : "ko-KR",
+    "no_NO" : "nb-NO",
+    "pt" : "pt-BR",
+    "zh_Hant_TW" : "zh-Hant"
+  },
+  "fallback" : "en-US",
+  "result" : "passed",
+  "tier" : [
+    "en-US",
+    "en-GB",
+    "en-CA",
+    "fr-CA",
+    "en-AU",
+    "de-DE",
+    "fr-FR",
+    "it-IT",
+    "nl-NL",
+    "ja-JP",
+    "ko-KR",
+    "sv-SE",
+    "da-DK",
+    "nb-NO",
+    "fi-FI"
+  ],
+  "unsupported" : [
+    "ru-RU",
+    "tr-TR",
+    "zh-Hans",
+    "xx",
+    ""
+  ]
+}

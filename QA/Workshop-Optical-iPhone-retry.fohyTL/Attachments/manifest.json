@@ -1,0 +1,17 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "7F6F11DB-DFB8-4D7D-B7E7-A647B724659F",
+        "deviceName" : "GF isolated manual-qa 93cfbd2729a8468d8cd0d7ae36e3149a iPhone 18 Pro",
+        "exportedFileName" : "F1B66BCC-D7FF-4183-88BB-352D3A643EDA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "10-iphone-landscape-large-text_0_BD0D0DAC-E0CF-4E55-85BA-74F4082268B1.png",
+        "timestamp" : 1796172538.301
+      }
+    ],
+    "testIdentifier" : "QzJourney/testLandscapeAndLargestTextKeepAngleControlsReachable()",
+    "testIdentifierURL" : "test://com.apple.xcode/PegPuzzle/PrismJourney/QzJourney/testLandscapeAndLargestTextKeepAngleControlsReachable"
+  }
+]

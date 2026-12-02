@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "ACF0D160-F67B-4B3E-AC33-2D1E5C10CF4B",
+        "deviceName" : "GF isolated manual-qa 2be6afca92ca469a873b674fa671e855 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 15,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "LilacArc · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796172465.471,
+  "passedTests" : 15,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796172240.01,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "PrismJourney",
+      "testIdentifier" : 12,
+      "testIdentifierString" : "QzJourney/testLandscapeAndLargestTextKeepAngleControlsReachable()",
+      "testIdentifierURL" : "test://com.apple.xcode/PegPuzzle/PrismJourney/QzJourney/testLandscapeAndLargestTextKeepAngleControlsReachable",
+      "testName" : "testLandscapeAndLargestTextKeepAngleControlsReachable()"
+    }
+  ],
+  "title" : "Test - LilacArc",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 16
+}

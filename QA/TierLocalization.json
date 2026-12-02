@@ -1,0 +1,573 @@
+{
+  "base_language": "en-US",
+  "tier_1": [
+    "en-US",
+    "en-GB",
+    "en-CA",
+    "fr-CA",
+    "en-AU",
+    "de-DE",
+    "fr-FR",
+    "it-IT",
+    "nl-NL",
+    "ja-JP",
+    "ko-KR",
+    "sv-SE",
+    "da-DK",
+    "nb-NO",
+    "fi-FI"
+  ],
+  "all_packaged_locales": [
+    "ar-SA",
+    "da-DK",
+    "de",
+    "de-DE",
+    "en",
+    "en-AU",
+    "en-CA",
+    "en-GB",
+    "en-US",
+    "es",
+    "fi-FI",
+    "fr",
+    "fr-CA",
+    "fr-FR",
+    "it",
+    "it-IT",
+    "ja-JP",
+    "ko-KR",
+    "nb-NO",
+    "nl-NL",
+    "pt-BR",
+    "sv-SE",
+    "zh-Hant"
+  ],
+  "compiled_bundles": {
+    "com.pegpuzzle.app": {
+      "ar-SA": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version"
+        ]
+      },
+      "da-DK": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets",
+          "workshop_1"
+        ]
+      },
+      "de": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "de-DE": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "en": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-AU": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-CA": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-GB": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-US": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "es": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version",
+          "widgets"
+        ]
+      },
+      "fi-FI": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version"
+        ]
+      },
+      "fr": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "fr-CA": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "fr-FR": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "it": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "privacy",
+          "version"
+        ]
+      },
+      "it-IT": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "privacy",
+          "version"
+        ]
+      },
+      "ja-JP": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version"
+        ]
+      },
+      "ko-KR": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version"
+        ]
+      },
+      "nb-NO": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "workshop_1"
+        ]
+      },
+      "nl-NL": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "hints",
+          "ok",
+          "privacy",
+          "version",
+          "widgets"
+        ]
+      },
+      "pt-BR": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "sv-SE": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "workshop_1"
+        ]
+      },
+      "zh-Hant": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version"
+        ]
+      }
+    },
+    "com.pegpuzzle.app.facet": {
+      "ar-SA": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version"
+        ]
+      },
+      "da-DK": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets",
+          "workshop_1"
+        ]
+      },
+      "de": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "de-DE": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "en": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-AU": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-CA": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-GB": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "en-US": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": []
+      },
+      "es": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version",
+          "widgets"
+        ]
+      },
+      "fi-FI": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version"
+        ]
+      },
+      "fr": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "fr-CA": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "fr-FR": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "it": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "privacy",
+          "version"
+        ]
+      },
+      "it-IT": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "privacy",
+          "version"
+        ]
+      },
+      "ja-JP": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version"
+        ]
+      },
+      "ko-KR": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version"
+        ]
+      },
+      "nb-NO": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "workshop_1"
+        ]
+      },
+      "nl-NL": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "hints",
+          "ok",
+          "privacy",
+          "version",
+          "widgets"
+        ]
+      },
+      "pt-BR": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "widgets"
+        ]
+      },
+      "sv-SE": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "ok",
+          "version",
+          "workshop_1"
+        ]
+      },
+      "zh-Hant": {
+        "keys": 116,
+        "workshop_content_keys": 14,
+        "puzzle_ids": 112,
+        "shared_terms_with_en_us": [
+          "version"
+        ]
+      }
+    }
+  },
+  "puzzle_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ]
+}
