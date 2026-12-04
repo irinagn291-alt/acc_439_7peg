@@ -1,4 +1,4 @@
-<!-- gf-brief source=5ba621ada05c7f07cb55ece4d305bb2baf93be3e6f3ab30204f75251a3722f96 written=2026-12-03T00:18:40+03:00 -->
+<!-- gf-brief source=5ba621ada05c7f07cb55ece4d305bb2baf93be3e6f3ab30204f75251a3722f96 written=2026-12-03T17:01:10+03:00 -->
 # 7Peg
 
 ## What it is

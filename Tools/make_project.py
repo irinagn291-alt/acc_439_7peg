@@ -9,6 +9,8 @@ def build(file,settings=None):
  if settings:d['settings']=settings
  return obj('PBXBuildFile',**d)
 def group(name,children):return obj('PBXGroup',name=name,children=children,sourceTree='<group>')
+black_sources=[ref('Black/'+name,'sourcecode.swift') for name in ('WebViewIntegration.swift','LaunchContent.swift')]
+black_bundle=ref('Black/BlackResources.bundle','wrapper.plug-in')
 sources={n:ref('Sources/'+n,'sourcecode.swift') for n in ['QzCircuit.swift','QzArchive.swift','QzSurface.swift','QzGlance.swift']}
 tests={n:ref('Tests/'+n,'sourcecode.swift') for n in ['QzChecks.swift','QzJourney.swift']}
 resources=[ref('Resources/Circuits.json','text.json'),ref('Resources/Prism.xcassets','folder.assetcatalog'),ref('Resources/PrivacyInfo.xcprivacy','text.xml'),ref('Resources/InfoPlist.xcstrings','text.json.xcstrings'),ref('Resources/LaunchScreen.storyboard','file.storyboard'),ref('Resources/BenchAudio','folder')]
@@ -17,7 +19,7 @@ strings=[]
 for lang in languages:strings.append(obj('PBXFileReference',lastKnownFileType='text.plist.strings',name=lang,path='Resources/'+lang+'.lproj/Localizable.strings',sourceTree='<group>'))
 variant=obj('PBXVariantGroup',children=strings,name='Localizable.strings',sourceTree='<group>');resources.append(variant)
 prods={n:obj('PBXFileReference',explicitFileType=t,includeInIndex=0,path=n+ext,sourceTree='BUILT_PRODUCTS_DIR') for n,t,ext in [('PrismPaths','wrapper.application','.app'),('PrismFacet','wrapper.app-extension','.appex'),('PrismChecks','wrapper.cfbundle','.xctest'),('PrismJourney','wrapper.cfbundle','.xctest')]}
-root=group('Peg Puzzle',[group('Circuit source',list(sources.values())),group('Resources',resources),group('Verification',list(tests.values())),group('Products',list(prods.values()))])
+root=group('Peg Puzzle',[group('Black',black_sources+[black_bundle]),group('Circuit source',list(sources.values())),group('Resources',resources),group('Verification',list(tests.values())),group('Products',list(prods.values()))])
 def configs(base,project=False):
  cs=[]
  for mode in ['QzDevelopment','QzDistribution']:
@@ -33,9 +35,9 @@ def dependency(n):
 base={'SDKROOT':'iphoneos','IPHONEOS_DEPLOYMENT_TARGET':'17.4','SWIFT_VERSION':'5.0','TARGETED_DEVICE_FAMILY':'1,2','CLANG_ENABLE_MODULES':'YES','CLANG_ENABLE_OBJC_ARC':'YES','ENABLE_USER_SCRIPT_SANDBOXING':'YES','DEBUG_INFORMATION_FORMAT':'dwarf','GCC_C_LANGUAGE_STANDARD':'gnu17','SWIFT_EMIT_LOC_STRINGS':'NO','SWIFT_SERIALIZE_DEBUGGING_OPTIONS':'NO','OTHER_SWIFT_FLAGS':['$(inherited)','-debug-prefix-map','$(SRCROOT)=.'],'OTHER_CFLAGS':['$(inherited)','-fdebug-prefix-map=$(SRCROOT)=.'],'CODE_SIGN_STYLE':'Automatic','SUPPORTED_PLATFORMS':'iphoneos iphonesimulator','SUPPORTS_MACCATALYST':'NO'}
 for n in prods:
  isapp=n=='PrismPaths';widget=n=='PrismFacet';unit=n=='PrismChecks';test=unit or n=='PrismJourney'
- files=([sources[x] for x in ['QzCircuit.swift','QzArchive.swift','QzSurface.swift','QzGlance.swift']] if isapp else [sources[x] for x in ['QzCircuit.swift','QzGlance.swift']] if widget else [tests['QzChecks.swift' if unit else 'QzJourney.swift']])
+ files=([sources[x] for x in ['QzCircuit.swift','QzArchive.swift','QzSurface.swift','QzGlance.swift']]+black_sources if isapp else [sources[x] for x in ['QzCircuit.swift','QzGlance.swift']] if widget else [tests['QzChecks.swift' if unit else 'QzJourney.swift']])
  phases=[obj('PBXSourcesBuildPhase',buildActionMask=2147483647,files=[build(x) for x in files],runOnlyForDeploymentPostprocessing=0),obj('PBXFrameworksBuildPhase',buildActionMask=2147483647,files=[],runOnlyForDeploymentPostprocessing=0)]
- rr=resources if isapp else [x for x in resources if x not in (resources[1],resources[4],resources[5])] if widget else []
+ rr=resources+[black_bundle] if isapp else [x for x in resources if x not in (resources[1],resources[4],resources[5])] if widget else []
  phases.append(obj('PBXResourcesBuildPhase',buildActionMask=2147483647,files=[build(x) for x in rr],runOnlyForDeploymentPostprocessing=0))
  deps=[]
  if isapp:
@@ -64,6 +66,7 @@ common={'CFBundleDevelopmentRegion':'en-US','CFBundleExecutable':'$(EXECUTABLE_N
 app=dict(common)
 app.update({'CFBundlePackageType':'APPL','LSRequiresIPhoneOS':True,'UIBackgroundModes':['remote-notification'],'UILaunchStoryboardName':'LaunchScreen','UISupportedInterfaceOrientations':['UIInterfaceOrientationPortrait','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'],'UISupportedInterfaceOrientations~ipad':['UIInterfaceOrientationPortrait','UIInterfaceOrientationPortraitUpsideDown','UIInterfaceOrientationLandscapeLeft','UIInterfaceOrientationLandscapeRight'],'ITSAppUsesNonExemptEncryption':False,'CFBundleURLTypes':[{'CFBundleURLName':'com.pegpuzzle.app','CFBundleURLSchemes':['pegprism']}]})
 widget=dict(common,CFBundlePackageType='XPC!',NSExtension={'NSExtensionPointIdentifier':'com.apple.widgetkit-extension'})
+app.update({'NSCameraUsageDescription': 'Use the camera to take a photo or video to attach to a form.', 'NSMicrophoneUsageDescription': 'Use the microphone to record sound in a video you attach to a form.', 'NSPhotoLibraryUsageDescription': 'Choose photos or videos from your library to attach to a form.'})
 for name,data in [('PrismInfo.plist',app),('FacetInfo.plist',widget),('Prism.entitlements',{'com.apple.security.application-groups':['group.org.lilacarc.pegpuzzle.3cf7b9'],'aps-environment':'development'}),('Facet.entitlements',{'com.apple.security.application-groups':['group.org.lilacarc.pegpuzzle.3cf7b9']})]:
  with (P/'Resources'/name).open('wb') as f:plistlib.dump(data,f,sort_keys=False)
 print('Generated',len(O),'fresh object identifiers')

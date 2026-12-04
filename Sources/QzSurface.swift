@@ -130,7 +130,13 @@ private struct InstrumentGlass:View {
 @main struct A6w:App {
  @StateObject private var v=M8c()
  @UIApplicationDelegateAdaptor(U1s.self) var r
- var body:some Scene {WindowGroup {root.environmentObject(v).environment(\.locale,v.formatLocale).environment(\.layoutDirection,v.lang == "ar-SA" ? .rightToLeft : .leftToRight).preferredColorScheme(.dark).tint(Optics.themeAccent(v.s.theme,standard:Optics.beam))}}
+ var body:some Scene {
+  WindowGroup {
+   LaunchContent {
+    root.environmentObject(v).environment(\.locale,v.formatLocale).environment(\.layoutDirection,v.lang == "ar-SA" ? .rightToLeft : .leftToRight).preferredColorScheme(.dark).tint(Optics.themeAccent(v.s.theme,standard:Optics.beam))
+   }
+  }
+ }
 
  @ViewBuilder private var root:some View {
   #if DEBUG && targetEnvironment(simulator)
@@ -223,7 +229,7 @@ struct C4q:View {
    .onReceive(Timer.publish(every:60,on:.main,in:.common).autoconnect()){_ in now=v.now}
    .onReceive(NotificationCenter.default.publisher(for:.NSCalendarDayChanged)){_ in now=v.now}
    .onChange(of:phase){_,p in if p == .active {now=v.now;Task{await v.e3()}}}
-   .onOpenURL{u in route(u.host ?? "worlds")}
+   .onNativeURL{u in route(u.host ?? "worlds")}
    .onReceive(NotificationCenter.default.publisher(for:Notification.Name("QzRoute"))){n in route(n.object as? String ?? "worlds")}
    .alert(v.t("attention"),isPresented:Binding(get:{!v.notice.isEmpty},set:{if !$0 {v.notice=""}})){Button(v.t("ok")){v.notice=""}} message:{Text(v.notice)}
  }
